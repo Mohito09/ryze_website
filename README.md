@@ -1,18 +1,114 @@
-# React + Vite
+# Get-Ryze.ai Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a redesign of the Get-Ryze.ai website with the goal of improving
+visual appeal, user experience, and clarity of communication while keeping the
+design modern, clean, and professional.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔍 Project Overview
 
-## React Compiler
+The redesigned website focuses on:
+- Clearly explaining what Ryze does and its value proposition
+- Providing a smooth and intuitive user experience
+- Using a modular and scalable frontend architecture
+- Adding purposeful animations to enhance user interaction without distraction
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+The project is built as a frontend-only application and is optimized for
+responsiveness and readability across devices.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** – Component-based UI development
+- **Vite** – Fast development and build tool
+- **Tailwind CSS** – Utility-first styling for clean and responsive design
+- **React Router** – Client-side routing for multiple pages
+- **Framer Motion** – Purpose-driven animations and transitions
+- **Vercel** – Deployment and hosting
+
+---
+
+## 📄 Pages Implemented
+
+- **Home** – Hero section, features, testimonials, pricing, and CTAs
+- **Features** – Detailed overview of Ryze’s core capabilities
+- **Pricing** – Clear pricing plans with interactive focus effects
+- **Book a Demo** – Lead capture form for user conversion
+
+> The assignment required a homepage and at least two inner pages.
+> This project exceeds that requirement.
+
+---
+
+## 🧱 Modular Structure
+
+The project follows a modular structure for scalability and maintainability:
+```
+src/
+├── components/
+│ ├── Header.jsx
+│ ├── Hero.jsx
+│ ├── Features.jsx
+│ ├── Testimonials.jsx
+│ ├── Pricing.jsx
+│ └── Footer.jsx
+│
+├── pages/
+│ ├── Home.jsx
+│ ├── FeaturesPage.jsx
+│ ├── PricingPage.jsx
+│ └── DemoPage.jsx
+│
+├── App.jsx
+└── main.jsx
+```
+
+Each section is designed as a reusable component, making future updates and
+feature additions straightforward.
+
+---
+
+## ✨ Animations & UX
+
+- Scroll-based reveal animations for sections
+- Staggered animations for feature, pricing, and testimonial cards
+- Hover-based focus and fade effects to guide user attention
+- Hero entrance animation for strong first impression
+
+All animations are implemented using **Framer Motion** and are designed to be
+subtle, consistent, and performance-friendly.
+
+---
+
+## 📱 Responsiveness
+
+- Fully responsive layout using Tailwind CSS
+- Optimized for desktop, tablet, and mobile screens
+- Accessible typography and spacing for better readability
+
+---
+
+## 🚀 Live Demo
+
+👉 **Live Website:**  
+https://ryze-website-seven.vercel.app/
+
+---
+
+## 📦 Repository
+
+This repository contains the complete source code for the Get-Ryze.ai website
+redesign project.
+
+---
+
+## 📝 Notes
+
+This project was created as part of an internship assignment to demonstrate:
+- Frontend design skills
+- UI/UX understanding
+- Component-based architecture
+- Clean, maintainable React code
+
